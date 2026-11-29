@@ -10,11 +10,11 @@
       "fullTitle": "第1集｜求職自我介紹",
       "date": "2026-11-22",
       "category": "求職面試",
-      "audio": "episodes/2026-11-22_001.mp3",
-      "vtt": null,
-      "duration": 106.083,
-      "bytes": 849043,
-      "guid": "aussie-english-2026-11-22-d1709da7"
+      "audio": "episodes/2026-11-22_001_v2.mp3",
+      "vtt": "episodes/2026-11-22_001_v2.vtt",
+      "duration": 258.456,
+      "bytes": 3101924,
+      "guid": "aussie-english-2026-11-22-d1709da7-v2-c0d49c50"
     },
     {
       "n": 2,
@@ -22,11 +22,11 @@
       "fullTitle": "第2集｜揪人打匹克球",
       "date": "2026-11-22",
       "category": "社交運動",
-      "audio": "episodes/2026-11-22_002.mp3",
-      "vtt": null,
-      "duration": 123.272,
-      "bytes": 986551,
-      "guid": "aussie-english-2026-11-22-bf8b59e0"
+      "audio": "episodes/2026-11-22_002_v2.mp3",
+      "vtt": "episodes/2026-11-22_002_v2.vtt",
+      "duration": 120.111,
+      "bytes": 1441790,
+      "guid": "aussie-english-2026-11-22-bf8b59e0-v2-1d994f0c"
     },
     {
       "n": 3,
@@ -34,11 +34,11 @@
       "fullTitle": "第3集｜機場入境",
       "date": "2026-11-23",
       "category": "入境與行政",
-      "audio": "episodes/2026-11-23_003.mp3",
-      "vtt": null,
-      "duration": 214.413,
-      "bytes": 1715678,
-      "guid": "aussie-english-2026-11-23-98661293"
+      "audio": "episodes/2026-11-23_003_v2.mp3",
+      "vtt": "episodes/2026-11-23_003_v2.vtt",
+      "duration": 139.807,
+      "bytes": 1678140,
+      "guid": "aussie-english-2026-11-23-98661293-v2-ad5fac1a"
     },
     {
       "n": 4,
@@ -46,11 +46,11 @@
       "fullTitle": "第4集｜工地與職場用語",
       "date": "2026-11-24",
       "category": "職場與工地",
-      "audio": "episodes/2026-11-24_004.mp3",
-      "vtt": null,
-      "duration": 255.086,
-      "bytes": 2041068,
-      "guid": "aussie-english-2026-11-24-f3ce8d1c"
+      "audio": "episodes/2026-11-24_004_v2.mp3",
+      "vtt": "episodes/2026-11-24_004_v2.vtt",
+      "duration": 160.235,
+      "bytes": 1923282,
+      "guid": "aussie-english-2026-11-24-f3ce8d1c-v2-fb77a79b"
     },
     {
       "n": 5,
@@ -58,11 +58,11 @@
       "fullTitle": "第5集｜租房看房",
       "date": "2026-11-25",
       "category": "居住租屋",
-      "audio": "episodes/2026-11-25_005.mp3",
-      "vtt": null,
-      "duration": 231.393,
-      "bytes": 1851512,
-      "guid": "aussie-english-2026-11-25-3865c7ea"
+      "audio": "episodes/2026-11-25_005_v2.mp3",
+      "vtt": "episodes/2026-11-25_005_v2.vtt",
+      "duration": 149.473,
+      "bytes": 1794124,
+      "guid": "aussie-english-2026-11-25-3865c7ea-v2-b48760c0"
     },
     {
       "n": 6,
@@ -70,11 +70,11 @@
       "fullTitle": "第6集｜點餐購物",
       "date": "2026-11-26",
       "category": "飲食購物",
-      "audio": "episodes/2026-11-26_006.mp3",
-      "vtt": null,
-      "duration": 227.37,
-      "bytes": 1819329,
-      "guid": "aussie-english-2026-11-26-240c52ed"
+      "audio": "episodes/2026-11-26_006_v2.mp3",
+      "vtt": "episodes/2026-11-26_006_v2.vtt",
+      "duration": 137.169,
+      "bytes": 1646480,
+      "guid": "aussie-english-2026-11-26-240c52ed-v2-73c6447e"
     },
     {
       "n": 7,

@@ -4,48 +4,65 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="theme-color" content="#0c4a6e">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f1e9d6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16211b" media="(prefers-color-scheme: dark)">
   <title>澳洲打工度假實用英文</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500&display=swap">
   <link rel="stylesheet" href="player.css">
 </head>
 <body>
-  <header class="top">
-    <a class="home" href="../">澳洲打工度假實用英文</a>
-    <button type="button" id="btnList" class="text-btn hidden" aria-label="返回目錄">目錄</button>
+  <header class="bar">
+    <a class="bar-name" href="../">澳洲打工度假實用英文</a>
+    <button type="button" id="btnList" class="bar-back hidden" aria-label="回到目錄">目錄</button>
   </header>
 
   <main>
     <section id="listView">
-      <h1>選一集開始聽</h1>
-      <p class="lead">點一集就能聽。有逐字稿的會邊播邊跟著亮字，播完自動接下集。</p>
-      <ol id="episodeList" class="ep-list"></ol>
+      <div class="masthead">
+        <p class="kicker">每日一課　Daily Lesson</p>
+        <h1>澳洲打工度假<br>實用英文</h1>
+        <p class="deck">中文解說，澳洲口音例句，每句唸兩遍。<br>點一集開始，播完自動接下一集。</p>
+        <p class="tally" id="tally"></p>
+      </div>
+      <h2 class="section-label">目錄</h2>
+      <ol id="episodeList" class="index"></ol>
     </section>
 
     <section id="playView" class="hidden">
-      <div class="now">
-        <p class="now-kicker" id="nowMeta"></p>
+      <header class="opener">
+        <p class="opener-no" id="nowNo"></p>
         <h2 id="nowTitle"></h2>
-      </div>
+        <p class="opener-meta" id="nowMeta"></p>
+      </header>
       <div id="transcript" class="transcript" aria-live="polite">
-        <p class="muted" id="transcriptHint">這一集還沒有逐字稿，先聽語音就好。播完會自動接下集。</p>
+        <p class="note" id="transcriptHint">這一集還沒有逐字稿，先聽語音就好。播完會自動接下一集。</p>
         <div id="cues"></div>
       </div>
     </section>
   </main>
 
   <footer class="dock">
-    <div class="progress-row">
-      <span id="tCur">0:00</span>
-      <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="進度">
-      <span id="tDur">0:00</span>
+    <div class="scrub">
+      <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="播放進度">
+      <div class="times"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
     </div>
-    <div class="controls">
-      <button type="button" id="btnPrev" class="icon-btn" aria-label="上一集">⟨⟨</button>
-      <button type="button" id="btnPlay" class="play-btn" aria-label="播放">播放</button>
-      <button type="button" id="btnNext" class="icon-btn" aria-label="下一集">⟩⟩</button>
+    <div class="deck-row">
+      <button type="button" id="btnPrev" class="ctl" aria-label="上一集">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 5.5v13L9 12z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      </button>
+      <button type="button" id="btnPlay" class="go" aria-label="播放">
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.4z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" id="btnNext" class="ctl" aria-label="下一集">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 5.5v13L15 12z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      </button>
     </div>
-    <p class="now-mini" id="dockTitle">尚未選擇</p>
+    <p class="dock-title" id="dockTitle">尚未選擇</p>
     <!-- 唯一的 audio 元素：換集只改 src，讓 iOS 鎖屏能自動接下集 -->
     <audio id="audio" playsinline webkit-playsinline preload="auto"></audio>
   </footer>

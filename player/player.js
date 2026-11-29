@@ -16,6 +16,8 @@
   const tCur = $("tCur");
   const tDur = $("tDur");
   const nowTitle = $("nowTitle");
+  const nowNo = $("nowNo");
+  const tally = $("tally");
   const nowMeta = $("nowMeta");
   const dockTitle = $("dockTitle");
 
@@ -76,22 +78,38 @@
     }
   }
 
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const shortDate = (d) => d.slice(5).replace("-", ".");
+
   function renderList() {
     episodeList.innerHTML = "";
     episodes.forEach((ep, i) => {
       const li = document.createElement("li");
       const btn = document.createElement("button");
       btn.type = "button";
-      const mins = fmt(ep.duration);
+      btn.className = "ep";
       btn.innerHTML =
-        `<span class="ep-n">第 ${ep.n} 集</span>` +
-        `<span class="ep-title">${escapeHtml(ep.title)}` +
-        (ep.vtt ? `<span class="badge">有逐字稿</span>` : "") +
-        `</span>` +
-        `<span class="ep-meta">${escapeHtml(ep.date)}　${escapeHtml(ep.category)}　${mins}</span>`;
+        `<span class="ep-no">${pad2(ep.n)}</span>` +
+        `<span class="ep-title">${escapeHtml(ep.title)}</span>` +
+        `<span class="ep-state"></span>` +
+        `<span class="ep-meta">${escapeHtml(shortDate(ep.date))}　${escapeHtml(ep.category)}　${fmt(ep.duration)}` +
+        (ep.vtt ? `<span class="ep-tx">附逐字稿</span>` : "") +
+        `</span>`;
       btn.addEventListener("click", () => select(i, { autoplay: true, show: true }));
       li.appendChild(btn);
       episodeList.appendChild(li);
+    });
+    const total = episodes.reduce((s, e) => s + (e.duration || 0), 0);
+    tally.textContent = `共 ${episodes.length} 集　約 ${Math.round(total / 60)} 分鐘`;
+    markCurrent();
+  }
+
+  function markCurrent() {
+    [...episodeList.children].forEach((li, i) => {
+      const on = i === index;
+      li.classList.toggle("now", on);
+      const st = li.querySelector(".ep-state");
+      if (st) st.textContent = on ? "播放中" : "";
     });
   }
 
@@ -122,9 +140,11 @@
     try {
     const ep = episodes[i];
     if (show) showPlayView();
-    nowTitle.textContent = ep.fullTitle || `第${ep.n}集｜${ep.title}`;
+    nowNo.textContent = `第 ${pad2(ep.n)} 集`;
+    nowTitle.textContent = ep.title;
     nowMeta.textContent = `${ep.date}　${ep.category}`;
-    dockTitle.textContent = nowTitle.textContent;
+    dockTitle.textContent = ep.fullTitle || `第${ep.n}集｜${ep.title}`;
+    markCurrent();
     history.replaceState(null, "", `#${ep.n}`);
     cues = [];
     activeCue = -1;
@@ -174,8 +194,13 @@
     cues.forEach((c, i) => {
       const b = document.createElement("button");
       b.type = "button";
-      b.className = "cue";
-      b.textContent = c.text;
+      const latin = (c.text.match(/[A-Za-z]/g) || []).length;
+      const cjk = (c.text.match(/[\u3400-\u9fff]/g) || []).length;
+      b.className = "cue" + (latin >= 6 && cjk <= 2 ? " en" : "");
+      const span = document.createElement("span");
+      span.className = "t";
+      span.textContent = c.text;
+      b.appendChild(span);
       b.addEventListener("click", () => {
         audio.currentTime = Math.max(0, c.start);
         audio.play().catch(() => {});
@@ -201,7 +226,8 @@
 
   function scrollToCue(i) {
     const el = cuesEl.children[i];
-    if (el) el.scrollIntoView({ block: "center", behavior: "smooth" });
+    const calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (el) el.scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
   }
 
   function cueAt(t) {
@@ -218,7 +244,7 @@
   function updateButtons() {
     btnPrev.disabled = index <= 0;
     btnNext.disabled = index < 0 || index >= episodes.length - 1;
-    btnPlay.textContent = audio.paused ? "播放" : "暫停";
+    btnPlay.classList.toggle("is-playing", !audio.paused);
     btnPlay.setAttribute("aria-label", audio.paused ? "播放" : "暫停");
   }
 
@@ -325,6 +351,7 @@
   audio.addEventListener("timeupdate", () => {
     if (!seeking && Number.isFinite(audio.duration) && audio.duration > 0) {
       seek.value = String(Math.round((audio.currentTime / audio.duration) * 1000));
+      seek.style.setProperty("--p", (audio.currentTime / audio.duration) * 100 + "%");
     }
     tCur.textContent = fmt(audio.currentTime);
     if (cues.length) highlight(cueAt(audio.currentTime), false);
@@ -351,6 +378,7 @@
 
   seek.addEventListener("input", () => {
     seeking = true;
+    seek.style.setProperty("--p", Number(seek.value) / 10 + "%");
     if (Number.isFinite(audio.duration)) {
       const t = (Number(seek.value) / 1000) * audio.duration;
       tCur.textContent = fmt(t);
@@ -375,7 +403,7 @@
   }, { passive: true });
 
   loadCatalog().catch((err) => {
-    $("listView").querySelector(".lead").textContent =
+    $("listView").querySelector(".deck").textContent =
       "清單暫時讀不到，請稍後再重新整理。(" + err.message + ")";
   });
 })();

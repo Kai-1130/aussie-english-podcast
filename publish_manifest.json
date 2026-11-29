@@ -2,63 +2,63 @@
   "episodes": {
     "2026-11-22_求職自我介紹": {
       "number": 1,
-      "enclosure": "2026-11-22_001.mp3",
-      "guid": "aussie-english-2026-11-22-d1709da7",
-      "sha256": "c6affdea2659317d29f7f52724b4d6db691457eec2c4682dbdd3381ffb0e4567",
-      "bytes": 849043,
+      "enclosure": "2026-11-22_001_v2.mp3",
+      "guid": "aussie-english-2026-11-22-d1709da7-v2-c0d49c50",
+      "sha256": "c0d49c501d39d93b6c8b628a864e188fb2ce83459876c9160e724a31ed2e0901",
+      "bytes": 3101924,
       "pubDate": "Sun, 22 Nov 2026 08:00:01 +0800",
-      "revision": 1,
-      "vtt": null
+      "revision": 2,
+      "vtt": "2026-11-22_001_v2.vtt"
     },
     "2026-11-22_揪人打匹克球": {
       "number": 2,
-      "enclosure": "2026-11-22_002.mp3",
-      "guid": "aussie-english-2026-11-22-bf8b59e0",
-      "sha256": "c8fbc36c721fdf1c2f71cfd4eaba1ff1008a58c54a04d33d7a6edde66acd70f4",
-      "bytes": 986551,
+      "enclosure": "2026-11-22_002_v2.mp3",
+      "guid": "aussie-english-2026-11-22-bf8b59e0-v2-1d994f0c",
+      "sha256": "1d994f0ce3cffc671581fe2fc49296ec5247436106983e631df37462022a33ef",
+      "bytes": 1441790,
       "pubDate": "Sun, 22 Nov 2026 08:00:02 +0800",
-      "revision": 1,
-      "vtt": null
+      "revision": 2,
+      "vtt": "2026-11-22_002_v2.vtt"
     },
     "2026-11-23_機場入境": {
       "number": 3,
-      "enclosure": "2026-11-23_003.mp3",
-      "guid": "aussie-english-2026-11-23-98661293",
-      "sha256": "9cc07aa2c3baa753de99234589301dffe2c51d3279e8f0da4b1cec8d6409d253",
-      "bytes": 1715678,
+      "enclosure": "2026-11-23_003_v2.mp3",
+      "guid": "aussie-english-2026-11-23-98661293-v2-ad5fac1a",
+      "sha256": "ad5fac1acde748a1a01af74e34a5b60f04b563bedd0ba03ef891dd0d2452e4ab",
+      "bytes": 1678140,
       "pubDate": "Mon, 23 Nov 2026 08:00:03 +0800",
-      "revision": 1,
-      "vtt": null
+      "revision": 2,
+      "vtt": "2026-11-23_003_v2.vtt"
     },
     "2026-11-24_工地與職場用語": {
       "number": 4,
-      "enclosure": "2026-11-24_004.mp3",
-      "guid": "aussie-english-2026-11-24-f3ce8d1c",
-      "sha256": "6ba2a3d4237db484682c96d3add29950b9b11525d4443dd8c0fc420013526c0f",
-      "bytes": 2041068,
+      "enclosure": "2026-11-24_004_v2.mp3",
+      "guid": "aussie-english-2026-11-24-f3ce8d1c-v2-fb77a79b",
+      "sha256": "fb77a79b4ff676c38c20e1e3a258c55246fa1214e2cdce572904fc0ed547a8cb",
+      "bytes": 1923282,
       "pubDate": "Tue, 24 Nov 2026 08:00:04 +0800",
-      "revision": 1,
-      "vtt": null
+      "revision": 2,
+      "vtt": "2026-11-24_004_v2.vtt"
     },
     "2026-11-25_租房看房": {
       "number": 5,
-      "enclosure": "2026-11-25_005.mp3",
-      "guid": "aussie-english-2026-11-25-3865c7ea",
-      "sha256": "79f09471f5be9c14d2f1caa9e5631b4e47e38128cbee7e30d6d9c21c25c6d057",
-      "bytes": 1851512,
+      "enclosure": "2026-11-25_005_v2.mp3",
+      "guid": "aussie-english-2026-11-25-3865c7ea-v2-b48760c0",
+      "sha256": "b48760c02e78e090abd9cf8b223e72bb85d1e019d9e3340ed688a4038fb91da7",
+      "bytes": 1794124,
       "pubDate": "Wed, 25 Nov 2026 08:00:05 +0800",
-      "revision": 1,
-      "vtt": null
+      "revision": 2,
+      "vtt": "2026-11-25_005_v2.vtt"
     },
     "2026-11-26_點餐購物": {
       "number": 6,
-      "enclosure": "2026-11-26_006.mp3",
-      "guid": "aussie-english-2026-11-26-240c52ed",
-      "sha256": "191874fc095cc50447447ccdec819612869632311116720e822987c5932047ee",
-      "bytes": 1819329,
+      "enclosure": "2026-11-26_006_v2.mp3",
+      "guid": "aussie-english-2026-11-26-240c52ed-v2-73c6447e",
+      "sha256": "73c6447e6653af1bc1134258d2f219712072a3c25cea7feb078a69c0565dc4aa",
+      "bytes": 1646480,
       "pubDate": "Thu, 26 Nov 2026 08:00:06 +0800",
-      "revision": 1,
-      "vtt": null
+      "revision": 2,
+      "vtt": "2026-11-26_006_v2.vtt"
     },
     "2026-11-27_看醫生": {
       "number": 7,
