@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>澳洲打工度假實用英文</title>
     <link>https://kai-1130.github.io/aussie-english-podcast/</link>
@@ -86,11 +86,12 @@
       <description>2026-11-27｜分類：醫療健康｜看醫生</description>
       <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>6:42</itunes:duration>
+      <itunes:duration>4:25</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://kai-1130.github.io/aussie-english-podcast/episodes/2026-11-27_007.mp3" length="3218444" type="audio/mpeg"/>
-      <guid isPermaLink="false">aussie-english-2026-11-27-6a89de62</guid>
+      <enclosure url="https://kai-1130.github.io/aussie-english-podcast/episodes/2026-11-27_007_v2.mp3" length="3183108" type="audio/mpeg"/>
+      <guid isPermaLink="false">aussie-english-2026-11-27-6a89de62-v2-6ff5f808</guid>
       <pubDate>Fri, 27 Nov 2026 08:00:07 +0800</pubDate>
+      <podcast:transcript url="https://kai-1130.github.io/aussie-english-podcast/episodes/2026-11-27_007_v2.vtt" type="text/vtt" language="zh-TW"/>
     </item>
   </channel>
 </rss>

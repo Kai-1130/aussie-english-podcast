@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#0c4a6e">
+  <title>澳洲打工度假實用英文</title>
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+  <header class="top">
+    <a class="home" href="../">澳洲打工度假實用英文</a>
+    <button type="button" id="btnList" class="text-btn hidden" aria-label="返回目錄">目錄</button>
+  </header>
+
+  <main>
+    <section id="listView">
+      <h1>選一集開始聽</h1>
+      <p class="lead">點一集就能聽。有逐字稿的會邊播邊跟著亮字，播完自動接下集。</p>
+      <ol id="episodeList" class="ep-list"></ol>
+    </section>
+
+    <section id="playView" class="hidden">
+      <div class="now">
+        <p class="now-kicker" id="nowMeta"></p>
+        <h2 id="nowTitle"></h2>
+      </div>
+      <div id="transcript" class="transcript" aria-live="polite">
+        <p class="muted" id="transcriptHint">這一集還沒有逐字稿，先聽語音就好。播完會自動接下集。</p>
+        <div id="cues"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dock">
+    <div class="progress-row">
+      <span id="tCur">0:00</span>
+      <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="進度">
+      <span id="tDur">0:00</span>
+    </div>
+    <div class="controls">
+      <button type="button" id="btnPrev" class="icon-btn" aria-label="上一集">⟨⟨</button>
+      <button type="button" id="btnPlay" class="play-btn" aria-label="播放">播放</button>
+      <button type="button" id="btnNext" class="icon-btn" aria-label="下一集">⟩⟩</button>
+    </div>
+    <p class="now-mini" id="dockTitle">尚未選擇</p>
+    <!-- 唯一的 audio 元素：換集只改 src，讓 iOS 鎖屏能自動接下集 -->
+    <audio id="audio" playsinline webkit-playsinline preload="auto"></audio>
+  </footer>
+
+  <script src="player.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+  "title": "澳洲打工度假實用英文",
+  "feed": "https://kai-1130.github.io/aussie-english-podcast/feed.xml",
+  "cover": "https://kai-1130.github.io/aussie-english-podcast/cover.jpg",
+  "base": "https://kai-1130.github.io/aussie-english-podcast",
+  "episodes": [
+    {
+      "n": 1,
+      "title": "求職自我介紹",
+      "fullTitle": "第1集｜求職自我介紹",
+      "date": "2026-11-22",
+      "category": "求職面試",
+      "audio": "episodes/2026-11-22_001.mp3",
+      "vtt": null,
+      "duration": 106.083,
+      "bytes": 849043,
+      "guid": "aussie-english-2026-11-22-d1709da7"
+    },
+    {
+      "n": 2,
+      "title": "揪人打匹克球",
+      "fullTitle": "第2集｜揪人打匹克球",
+      "date": "2026-11-22",
+      "category": "社交運動",
+      "audio": "episodes/2026-11-22_002.mp3",
+      "vtt": null,
+      "duration": 123.272,
+      "bytes": 986551,
+      "guid": "aussie-english-2026-11-22-bf8b59e0"
+    },
+    {
+      "n": 3,
+      "title": "機場入境",
+      "fullTitle": "第3集｜機場入境",
+      "date": "2026-11-23",
+      "category": "入境與行政",
+      "audio": "episodes/2026-11-23_003.mp3",
+      "vtt": null,
+      "duration": 214.413,
+      "bytes": 1715678,
+      "guid": "aussie-english-2026-11-23-98661293"
+    },
+    {
+      "n": 4,
+      "title": "工地與職場用語",
+      "fullTitle": "第4集｜工地與職場用語",
+      "date": "2026-11-24",
+      "category": "職場與工地",
+      "audio": "episodes/2026-11-24_004.mp3",
+      "vtt": null,
+      "duration": 255.086,
+      "bytes": 2041068,
+      "guid": "aussie-english-2026-11-24-f3ce8d1c"
+    },
+    {
+      "n": 5,
+      "title": "租房看房",
+      "fullTitle": "第5集｜租房看房",
+      "date": "2026-11-25",
+      "category": "居住租屋",
+      "audio": "episodes/2026-11-25_005.mp3",
+      "vtt": null,
+      "duration": 231.393,
+      "bytes": 1851512,
+      "guid": "aussie-english-2026-11-25-3865c7ea"
+    },
+    {
+      "n": 6,
+      "title": "點餐購物",
+      "fullTitle": "第6集｜點餐購物",
+      "date": "2026-11-26",
+      "category": "飲食購物",
+      "audio": "episodes/2026-11-26_006.mp3",
+      "vtt": null,
+      "duration": 227.37,
+      "bytes": 1819329,
+      "guid": "aussie-english-2026-11-26-240c52ed"
+    },
+    {
+      "n": 7,
+      "title": "看醫生",
+      "fullTitle": "第7集｜看醫生",
+      "date": "2026-11-27",
+      "category": "醫療健康",
+      "audio": "episodes/2026-11-27_007_v2.mp3",
+      "vtt": "episodes/2026-11-27_007_v2.vtt",
+      "duration": 265.221,
+      "bytes": 3183108,
+      "guid": "aussie-english-2026-11-27-6a89de62-v2-6ff5f808"
+    }
+  ]
+}
