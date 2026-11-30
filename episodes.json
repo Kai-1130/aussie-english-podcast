@@ -87,6 +87,18 @@
       "duration": 265.221,
       "bytes": 3183108,
       "guid": "aussie-english-2026-11-27-6a89de62-v2-6ff5f808"
+    },
+    {
+      "n": 8,
+      "title": "打電話應徵工作",
+      "fullTitle": "第8集｜打電話應徵工作",
+      "date": "2026-11-30",
+      "category": "求職面試",
+      "audio": "episodes/2026-11-30_008.mp3",
+      "vtt": "episodes/2026-11-30_008.vtt",
+      "duration": 450.743,
+      "bytes": 5409364,
+      "guid": "aussie-english-2026-11-30-c1e7f593"
     }
   ]
 }

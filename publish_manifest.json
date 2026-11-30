@@ -69,6 +69,16 @@
       "pubDate": "Fri, 27 Nov 2026 08:00:07 +0800",
       "revision": 2,
       "vtt": "2026-11-27_007_v2.vtt"
+    },
+    "2026-11-30_打電話應徵工作": {
+      "number": 8,
+      "enclosure": "2026-11-30_008.mp3",
+      "guid": "aussie-english-2026-11-30-c1e7f593",
+      "sha256": "d6969eb35acce7098a5c51b2ecfb1f3efeca69f244537d286e07b403436a08d9",
+      "bytes": 5409364,
+      "pubDate": "Mon, 30 Nov 2026 08:00:08 +0800",
+      "revision": 1,
+      "vtt": "2026-11-30_008.vtt"
     }
   }
 }

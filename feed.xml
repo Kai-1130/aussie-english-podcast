@@ -14,7 +14,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 27 Nov 2026 08:00:07 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:00:08 +0800</lastBuildDate>
     <item>
       <title>第1集｜求職自我介紹</title>
       <description>2026-11-22｜分類：求職面試｜求職自我介紹</description>
@@ -98,6 +98,18 @@
       <guid isPermaLink="false">aussie-english-2026-11-27-6a89de62-v2-6ff5f808</guid>
       <pubDate>Fri, 27 Nov 2026 08:00:07 +0800</pubDate>
       <podcast:transcript url="https://kai-1130.github.io/aussie-english-podcast/episodes/2026-11-27_007_v2.vtt" type="text/vtt" language="zh-TW"/>
+    </item>
+    <item>
+      <title>第8集｜打電話應徵工作</title>
+      <description>2026-11-30｜分類：求職面試｜打電話應徵工作</description>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>7:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kai-1130.github.io/aussie-english-podcast/episodes/2026-11-30_008.mp3" length="5409364" type="audio/mpeg"/>
+      <guid isPermaLink="false">aussie-english-2026-11-30-c1e7f593</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:08 +0800</pubDate>
+      <podcast:transcript url="https://kai-1130.github.io/aussie-english-podcast/episodes/2026-11-30_008.vtt" type="text/vtt" language="zh-TW"/>
     </item>
   </channel>
 </rss>
